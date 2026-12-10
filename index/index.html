@@ -3,59 +3,77 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>隐私政策 · Privacy Policy</title>
+<title>隐私政策</title>
 <style>
 :root{
-  --ink:#16181d;--sub:#61656e;--line:#e3e5ea;--bg:#fff;--box:#f4f6fa;--accent:#1a5cff;
-  --ph:#2f6bff;--warn:#fff8e6;--warnline:#f0c66b;--warnink:#6b5316;--tag:#eef2ff;
+  --ink:#16181d;
+  --sub:#61656e;
+  --line:#e3e5ea;
+  --bg:#ffffff;
+  --card:#ffffff;
+  --box:#f4f6fa;
+  --accent:#1a5cff;
+  --ph:#2f6bff;
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --ink:#e9eaee;--sub:#9aa0aa;--line:#33363d;--bg:#0f1013;--box:#1c1e24;--accent:#7ba4ff;
-    --ph:#8fb2ff;--warn:#2a2415;--warnline:#6b5a24;--warnink:#d9c489;--tag:#1b2130;
+    --ink:#e9eaee;
+    --sub:#9aa0aa;
+    --line:#33363d;
+    --bg:#0f1013;
+    --card:#0f1013;
+    --box:#1c1e24;
+    --accent:#7ba4ff;
+    --ph:#8fb2ff;
   }
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
 html{-webkit-text-size-adjust:100%;}
 body{
-  margin:0;background:var(--bg);color:var(--ink);
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
   font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",sans-serif;
-  font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+  font-size:16px;
+  line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+  overflow-wrap:break-word;
 }
-.wrap{max-width:800px;margin:0 auto;padding:22px 18px 46px;}
-.head{padding:6px 2px 16px;}
-.head h1{margin:0 0 6px;font-size:22px;line-height:1.4;}
-.head .meta{color:var(--sub);font-size:12.5px;line-height:1.95;}
-.switch{display:flex;gap:8px;margin:14px 0 2px;}
+.wrap{max-width:780px;margin:0 auto;padding:22px 18px 44px;}
+.head{padding:6px 2px 18px;}
+.head h1{margin:0 0 6px;font-size:22px;line-height:1.4;letter-spacing:.3px;}
+.head .meta{color:var(--sub);font-size:12.5px;line-height:1.9;}
+.switch{display:flex;gap:8px;margin:14px 0 4px;}
 .switch button{
   border:1px solid var(--line);background:var(--box);color:var(--ink);border-radius:999px;
   padding:5px 16px;font-size:12.5px;font-family:inherit;cursor:pointer;
 }
 .switch button.on{background:var(--accent);border-color:var(--accent);color:#fff;}
-.note{
-  background:var(--warn);border-left:4px solid var(--warnline);border-radius:8px;
-  padding:12px 15px;margin:14px 0 20px;font-size:13px;line-height:1.85;color:var(--warnink);
+h2{
+  font-size:16px;margin:30px 0 8px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);line-height:1.5;
 }
-h2{font-size:16px;margin:30px 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line);line-height:1.5;}
-h2:first-of-type{margin-top:6px;}
+h2:first-of-type{margin-top:8px;}
 h3{font-size:15px;margin:20px 0 4px;}
 p{margin:0 0 12px;}
 ul,ol{margin:0 0 14px;padding-left:1.25em;}
 li{margin-bottom:7px;}
-mark{background:none;color:var(--ph);border-bottom:1px dashed currentColor;padding:0;font-style:normal;}
-.box{background:var(--box);border-radius:10px;padding:14px 16px;margin:12px 0 18px;font-size:15px;}
+mark{
+  background:none;color:var(--ph);
+  border-bottom:1px dashed currentColor;padding:0;
+  font-style:normal;
+}
+.box{
+  background:var(--box);border-radius:10px;
+  padding:14px 16px;margin:12px 0 18px;font-size:15px;
+}
 .box p{margin:0 0 6px;}
 .box p:last-child{margin:0;}
-.lead{background:var(--tag);border-radius:10px;padding:14px 16px;margin:12px 0 18px;font-size:15px;}
-.lead p{margin:0 0 6px;}
-.lead p:last-child{margin:0;}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 16px;}
-table{width:100%;border-collapse:collapse;font-size:14px;}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:0;}
 th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left;}
 th{background:var(--box);font-weight:600;font-size:13px;}
 td span{display:block;}
-.chip{display:inline-block;background:var(--tag);border-radius:5px;padding:0 5px;font-size:12px;}
-small{color:var(--sub);font-size:12.5px;}
 @media (max-width:620px){
   table{display:block;}
   thead{display:none;}
@@ -65,8 +83,9 @@ small{color:var(--sub);font-size:12.5px;}
   td{border:0;padding:8px 14px;}
   td + td{border-top:1px dashed var(--line);}
   td::before{
-    content:attr(data-label);display:block;font-size:11px;letter-spacing:.5px;
-    color:var(--sub);margin-bottom:1px;font-weight:600;
+    content:attr(data-label);display:block;
+    font-size:11px;letter-spacing:.5px;color:var(--sub);
+    margin-bottom:1px;font-weight:600;
   }
 }
 footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:var(--sub);font-size:12.5px;line-height:1.9;}
@@ -78,9 +97,9 @@ footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:v
   <div class="head">
     <h1 id="title">隐私政策</h1>
     <div class="meta">
-      <span id="m-app">适用应用：<mark>【App Name】</mark></span><br>
-      <span id="m-dev">开发者：<mark>【Your Full Name】</mark>（个人开发者）</span><br>
-      <span id="m-date">版本 2.0 · 生效日期 <mark>【YYYY-MM-DD】</mark></span>
+      <span id="meta-app">适用应用：<mark>【App Name】</mark></span><br>
+      <span id="meta-dev">开发者：<mark>【Your Full Name】</mark>（个人开发者）</span><br>
+      <span id="meta-date">版本 1.0 · 生效日期 <mark>【YYYY-MM-DD】</mark></span>
     </div>
     <div class="switch">
       <button id="btn-zh" class="on" onclick="setLang('zh')">中文</button>
@@ -88,482 +107,303 @@ footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:v
     </div>
   </div>
 
-  <div class="note" id="devnote">
-    <b>上线前请删除本框。</b>所有 <mark>【】</mark> 需替换为真实信息。关键点：<b>本文件只描述通过 Google Play 分发的版本</b>——该版本集成 Crashlytics 与广告 SDK，<b>不含 Bugly</b>。国内商店版本请另建一份政策，二者不要混在一页里。
-  </div>
-
-  <!-- ==================== 中文 ==================== -->
+  <!-- ============ 中文 ============ -->
   <div id="lang-zh">
 
-    <div class="lead">
-      <p><strong>一句话概括：你的摄像头画面不会被我们收集。</strong>画面在你的设备之间局域网直传，开发者没有任何服务器接收它。</p>
-      <p><strong>但本应用含有广告与崩溃统计 SDK，它们会收集有限的技术数据。</strong>下文逐项列明收集了什么、为什么收集、与谁共享，以及你如何关闭。</p>
-    </div>
+    <p><mark>【应用名称】</mark>（以下简称"本应用"）由个人开发者 <mark>【你的真实姓名】</mark> 开发并运营。本政策说明本应用如何处理你的信息。安装或使用本应用，即表示你已阅读并理解本政策。</p>
 
-    <h2>一、适用范围</h2>
-    <p>本政策适用于通过 <strong>Google Play</strong> 分发的 <mark>【App Name】</mark>（"本应用"），由个人开发者 <mark>【你的真实姓名】</mark> 运营。</p>
-    <p>本应用针对不同市场发布了不同构建版本。本政策<strong>仅对应 Google Play 版本</strong>，该版本集成的第三方 SDK 为 <strong>Firebase Crashlytics</strong> 与 <strong>广告 SDK</strong>。面向中国大陆应用商店分发的版本使用另一套 SDK 与另一份隐私政策，其数据处理方式以该版本内展示的政策为准。</p>
-
-    <h2>二、应用核心功能如何处理信息</h2>
-    <p>本应用是一款局域网工具：将本机摄像头画面实时传输至同一 Wi-Fi 网络内的另一台设备。</p>
-    <ul>
-      <li>画面在你的两台设备之间<strong>点对点直传</strong>，不经过任何中转服务器；</li>
-      <li>画面仅在内存中处理，传输结束即释放，不写入存储、不上传；</li>
-      <li>开发者<strong>无法访问</strong>你的摄像头画面，也不保存任何画面记录；</li>
-      <li>本应用不需要注册账号，没有账号体系。</li>
-    </ul>
-    <p>这部分是本应用的主功能，我们确实不收集、不存储、不共享其中涉及的任何画面内容。</p>
-
-    <h2>三、第三方 SDK 收集的信息</h2>
-    <p>为实现崩溃诊断与广告投放，本应用集成了下列 SDK。它们各自独立处理数据，收集范围如下。<strong>这些 SDK 均在你同意本政策之后才会初始化。</strong></p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>SDK</th><th>提供方</th><th>目的</th><th>收集的数据</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td data-label="SDK"><span><strong>Firebase Crashlytics</strong></span></td>
-            <td data-label="提供方"><span>Google LLC（爱尔兰）</span></td>
-            <td data-label="目的"><span>崩溃与异常诊断，用于定位并修复导致闪退的问题</span></td>
-            <td data-label="收集的数据">
-              <span>崩溃堆栈与异常日志</span>
-              <span>App 版本、设备型号、操作系统版本</span>
-              <span>崩溃发生时间、Firebase 安装 ID（随机生成，不含账号信息）</span>
-            </td>
-          </tr>
-          <tr>
-            <td data-label="SDK"><span><strong><mark>【广告 SDK，如 Google AdMob】</mark></strong></span></td>
-            <td data-label="提供方"><span><mark>【Google LLC】</mark></span></td>
-            <td data-label="目的"><span>展示广告、衡量广告效果、防止广告欺诈</span></td>
-            <td data-label="收集的数据">
-              <span>Android 广告 ID（AAID，可重置）</span>
-              <span>IP 地址（用于推算大致位置，精确到城市级）</span>
-              <span>广告展示与点击等应用内交互</span>
-              <span>诊断信息（启动耗时、卡顿、耗电等性能数据）</span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>上述 SDK 收集的数据<strong>不包含</strong>你的摄像头画面、通讯录、短信、照片、精确位置坐标或任何账号凭证。</p>
-    <p>广告 SDK 仅将广告 ID 用于广告相关用途，<strong>不会将广告 ID 与你的姓名、邮箱等个人身份信息，或与 IMEI、MAC 地址等永久设备标识符关联</strong>。</p>
-
-    <h2>四、权限清单</h2>
-    <p>权限只在你使用对应功能时申请。拒绝某项权限只会使对应功能不可用，不影响其他功能。</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>权限</th><th>用途</th><th>说明</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td data-label="权限"><span>相机 CAMERA</span></td>
-            <td data-label="用途"><span>采集你要传输的实时画面</span></td>
-            <td data-label="说明"><span>仅在内存处理并局域网直传，不保存、不上传</span></td>
-          </tr>
-          <tr>
-            <td data-label="权限"><span>附近 Wi-Fi 设备 NEARBY_WIFI_DEVICES</span></td>
-            <td data-label="用途"><span>发现并连接同一网络的接收设备</span></td>
-            <td data-label="说明"><span>Android 13 及以上使用；仅本地发现，不外传设备信息</span></td>
-          </tr>
-          <tr>
-            <td data-label="权限"><span>精确位置 ACCESS_FINE_LOCATION</span></td>
-            <td data-label="用途"><span>仅 Android 12 及以下系统要求 Wi-Fi 扫描时提供</span></td>
-            <td data-label="说明"><span>Android 13 及以上本应用不申请；从不读取、不存储、不上传坐标</span></td>
-          </tr>
-          <tr>
-            <td data-label="权限"><span>网络状态 ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE / CHANGE_WIFI_STATE</span></td>
-            <td data-label="用途"><span>建立并维持局域网连接；广告 SDK 加载广告</span></td>
-            <td data-label="说明"><span>仅在本机使用</span></td>
-          </tr>
-          <tr>
-            <td data-label="权限"><span>前台服务 FOREGROUND_SERVICE 及 CAMERA / CONNECTED_DEVICE 子类型</span></td>
-            <td data-label="用途"><span>切到后台时保持传输不中断</span></td>
-            <td data-label="说明"><span>仅用于系统状态通知</span></td>
-          </tr>
-          <tr>
-            <td data-label="权限"><span>通知 POST_NOTIFICATIONS</span></td>
-            <td data-label="用途"><span>展示前台服务通知</span></td>
-            <td data-label="说明"><span>Android 13 及以上</span></td>
-          </tr>
-          <tr>
-            <td data-label="权限"><span>广告 ID AD_ID <span class="chip">普通权限</span></span></td>
-            <td data-label="用途"><span>广告 SDK 读取广告 ID 以投放与衡量广告</span></td>
-            <td data-label="说明"><span>无需用户点击授权；可在系统设置中重置或删除广告 ID</span></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h2>五、广告与个性化选择</h2>
-
-    <h3>5.1 你会看到什么广告</h3>
-    <p>本应用通过第三方广告 SDK 展示广告。根据你的同意状态与系统设置，广告可能是<strong>个性化广告</strong>（依据你的兴趣推断）或<strong>非个性化广告</strong>（仅依据当前内容，不依据历史行为）。</p>
-
-    <h3>5.2 如何关闭个性化广告</h3>
-    <p>你有三种方式，任一方式生效后我们不再使用广告 ID 为你做兴趣画像：</p>
-    <ol>
-      <li><strong>系统级：</strong>Android 设置 → Google → 广告 → 删除广告 ID / 停用广告个性化。停用后，应用读取到的广告 ID 会变成一串零。</li>
-      <li><strong>应用内：</strong>设置 → 隐私设置 → 个性化广告，关闭开关（若你所在地区要求，此入口同时用于更改或撤回同意）。</li>
-      <li><strong>邮件：</strong>发送请求至 <mark>【your email】</mark>。</li>
-    </ol>
-    <p>关闭个性化广告后你仍会看到广告，但相关性会下降，数量不会增加。</p>
-
-    <h3>5.3 欧洲经济区、英国与瑞士用户</h3>
-    <p>若你位于欧洲经济区、英国或瑞士，本应用会通过 <strong>Google 认证的意见征求管理平台（CMP，采用 Google UMP SDK）</strong> 在使用广告 ID 等标识符前征求你的同意，你可逐项选择用途与供应商。你可以随时通过"设置 → 隐私设置"重新打开该表单，更改或撤回你的选择。撤回同意不影响撤回前已进行的处理。</p>
-
-    <h3>5.4 加利福尼亚及其他美国州用户</h3>
-    <p>我们<strong>不出售</strong>你的个人信息，也不为跨情境行为广告而"共享"你的个人信息——除非你在意见征求中明确同意个性化广告。你可以按第 5.2 节的方式行使选择退出权。</p>
-
-    <h2>六、数据安全声明对照表</h2>
-    <p>下表与我们在 Google Play「数据安全」部分填写的声明一致，可作为核对依据。</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>数据类型</th><th>是否收集</th><th>用途</th><th>是否共享</th><th>是否必需</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td data-label="数据类型"><span>大致位置（由 IP 推算）</span></td>
-            <td data-label="是否收集"><span>是</span></td>
-            <td data-label="用途"><span>广告或营销</span></td>
-            <td data-label="是否共享"><span>是，与广告服务商</span></td>
-            <td data-label="是否必需"><span>可选</span></td>
-          </tr>
-          <tr>
-            <td data-label="数据类型"><span>设备或其他 ID（广告 ID）</span></td>
-            <td data-label="是否收集"><span>是</span></td>
-            <td data-label="用途"><span>广告或营销、防范欺诈</span></td>
-            <td data-label="是否共享"><span>是，与广告服务商</span></td>
-            <td data-label="是否必需"><span>可选</span></td>
-          </tr>
-          <tr>
-            <td data-label="数据类型"><span>应用内交互（广告展示、点击）</span></td>
-            <td data-label="是否收集"><span>是</span></td>
-            <td data-label="用途"><span>广告或营销、分析</span></td>
-            <td data-label="是否共享"><span>是，与广告服务商</span></td>
-            <td data-label="是否必需"><span>可选</span></td>
-          </tr>
-          <tr>
-            <td data-label="数据类型"><span>崩溃日志</span></td>
-            <td data-label="是否收集"><span>是</span></td>
-            <td data-label="用途"><span>应用功能（诊断与修复）</span></td>
-            <td data-label="是否共享"><span>是，与 Google（Crashlytics）</span></td>
-            <td data-label="是否必需"><span>是</span></td>
-          </tr>
-          <tr>
-            <td data-label="数据类型"><span>诊断信息（性能、卡顿、耗电）</span></td>
-            <td data-label="是否收集"><span>是</span></td>
-            <td data-label="用途"><span>分析、广告或营销</span></td>
-            <td data-label="是否共享"><span>是</span></td>
-            <td data-label="是否必需"><span>可选</span></td>
-          </tr>
-          <tr>
-            <td data-label="数据类型"><span>摄像头画面</span></td>
-            <td data-label="是否收集"><span>否</span></td>
-            <td data-label="用途"><span>—</span></td>
-            <td data-label="是否共享"><span>否</span></td>
-            <td data-label="是否必需"><span>—</span></td>
-          </tr>
-          <tr>
-            <td data-label="数据类型"><span>精确位置、通讯录、短信、照片、健康数据</span></td>
-            <td data-label="是否收集"><span>否</span></td>
-            <td data-label="用途"><span>—</span></td>
-            <td data-label="是否共享"><span>否</span></td>
-            <td data-label="是否必需"><span>—</span></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p><strong>安全措施：</strong>上述 SDK 传输的数据均通过 HTTPS/TLS 加密。<strong>删除机制：</strong>本应用无账号体系，不存在服务器端个人档案；如需删除广告 ID，可在系统设置中重置或删除（见 5.2）。</p>
-
-    <h2>七、存储与保留期限</h2>
-    <ul>
-      <li><strong>摄像头画面：</strong>不存储，传输结束即释放。</li>
-      <li><strong>Crashlytics 数据：</strong>由 Google 按其政策保留，默认保留期约 90 天，用于崩溃归因后即删除。</li>
-      <li><strong>广告相关数据：</strong>由广告服务商按其隐私政策保留，通常用于广告投放效果统计与反欺诈。</li>
-      <li><strong>开发者本地：</strong>我们不建立任何用户数据库，不保留可识别到你个人的记录。</li>
-    </ul>
-
-    <h2>八、你的权利</h2>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>权利</th><th>行使方式</th></tr></thead>
-        <tbody>
-          <tr><td data-label="权利"><span>知情、查阅</span></td><td data-label="行使方式"><span>本政策及第 6 节对照表；如需了解具体数据，可邮件询问</span></td></tr>
-          <tr><td data-label="权利"><span>撤回同意</span></td><td data-label="行使方式"><span>设置 → 隐私设置；或系统设置中关闭对应权限</span></td></tr>
-          <tr><td data-label="权利"><span>反对个性化广告 / 选择退出</span></td><td data-label="行使方式"><span>见第 5.2 节三种方式</span></td></tr>
-          <tr><td data-label="权利"><span>删除</span></td><td data-label="行使方式"><span>清除应用数据或卸载应用；广告 ID 可在系统设置中重置或删除</span></td></tr>
-          <tr><td data-label="权利"><span>投诉</span></td><td data-label="行使方式"><span>邮件 <mark>【your email】</mark>，我们 15 个工作日内答复；也可向所在地监管机构投诉</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h2>九、儿童</h2>
-    <p>本应用不面向儿童，面向 13 岁及以上用户（欧洲经济区与英国为 16 岁及以上）。我们不会有意收集儿童的个人信息，也不会有意通过广告 SDK 对儿童进行个性化广告投放。若你是监护人并认为儿童在未经同意的情况下使用了本应用，请联系 <mark>【your email】</mark>，我们会协助处理。</p>
-
-    <h2>十、跨境传输</h2>
-    <p>Crashlytics 与广告 SDK 的数据处理可能在中国境外（如欧盟、美国）进行，依据 Google 的标准合同条款等机制传输。摄像头画面不涉及跨境传输，因为它不离开你的设备与局域网。</p>
-
-    <h2>十一、政策更新</h2>
-    <p>当我们新增或移除 SDK、改变收集范围或适用法律变化时，会更新本政策并标注新的生效日期与版本号。涉及处理目的、方式或种类变更的，会在生效前于应用内以显著方式告知并重新征得你的同意；你不同意的，可停止使用并卸载本应用。</p>
-
-    <h2>十二、联系我们</h2>
+    <h2>一、概要</h2>
     <div class="box">
-      <p>开发者：<mark>【Your Full Name】</mark></p>
-      <p>邮箱：<mark>【your email】</mark></p>
-      <p>我们将在 15 个工作日内答复隐私相关请求。</p>
+      <p><strong>本应用不收集、不在任何服务器存储、不对外共享你的个人信息。</strong></p>
+      <p>本应用是一款局域网工具：本机摄像头画面通过同一 Wi-Fi 网络直接点对点传输到另一台设备。画面仅在传输期间存在于内存中，不会上传给开发者或任何第三方。无需注册账号，未集成广告、统计或追踪 SDK。</p>
+    </div>
+
+    <h2>二、我们不收集的信息</h2>
+    <ul>
+      <li>姓名、邮箱、手机号、通信地址或任何账号标识；</li>
+      <li>精确或大致的地理位置坐标；</li>
+      <li>设备标识符，如 IMEI、Android ID、广告 ID、MAC 地址；</li>
+      <li>通讯录、短信、通话记录、日历、剪切板内容；</li>
+      <li>设备上已安装的应用列表；</li>
+      <li>上传至任何服务器的照片、视频或摄像头画面；</li>
+      <li>传出设备的浏览记录、搜索记录或应用内交互日志。</li>
+    </ul>
+    <p>由于不收集个人信息，我们不出售、出租、交换或向任何人共享这些信息，也不进行跨境传输。</p>
+
+    <h2>三、申请的权限及用途</h2>
+    <p>权限仅在你使用对应功能时申请，并在系统弹窗之前说明用途。拒绝某项权限只会使对应功能不可用，不影响其他功能。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>权限</th><th>使用时机</th><th>用途</th><th>信息处理方式</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="权限"><span>相机（CAMERA）</span></td>
+            <td data-label="使用时机"><span>你开始传输画面时</span></td>
+            <td data-label="用途"><span>采集你要发送的实时摄像头画面</span></td>
+            <td data-label="信息处理"><span>仅在内存中处理并在局域网内点对点传输，不保存、不上传</span></td>
+          </tr>
+          <tr>
+            <td data-label="权限"><span>附近 Wi-Fi 设备（NEARBY_WIFI_DEVICES，Android 13 及以上）</span></td>
+            <td data-label="使用时机"><span>你搜索或连接接收端时</span></td>
+            <td data-label="用途"><span>发现并连接同一 Wi-Fi 网络内的设备</span></td>
+            <td data-label="信息处理"><span>仅用于本地发现与连接，不读取、不传出设备信息</span></td>
+          </tr>
+          <tr>
+            <td data-label="权限"><span>精确位置（ACCESS_FINE_LOCATION，仅 Android 12 及以下）</span></td>
+            <td data-label="使用时机"><span>仅在 Android 12 及以下搜索接收端时</span></td>
+            <td data-label="用途"><span>旧版本 Android 要求调用任何 Wi-Fi 扫描接口都必须持有该权限。Android 13 及以上本应用<strong>不申请</strong>该权限</span></td>
+            <td data-label="信息处理"><span>本应用从不读取、存储或传输你的地理坐标，不用于定位你本人</span></td>
+          </tr>
+          <tr>
+            <td data-label="权限"><span>Wi-Fi 与网络状态（ACCESS_WIFI_STATE / CHANGE_WIFI_STATE / ACCESS_NETWORK_STATE）</span></td>
+            <td data-label="使用时机"><span>传输全程</span></td>
+            <td data-label="用途"><span>建立并维持本地连接，判断网络可用性</span></td>
+            <td data-label="信息处理"><span>仅在本机使用</span></td>
+          </tr>
+          <tr>
+            <td data-label="权限"><span>前台服务（FOREGROUND_SERVICE / FOREGROUND_SERVICE_CAMERA / FOREGROUND_SERVICE_CONNECTED_DEVICE）</span></td>
+            <td data-label="使用时机"><span>传输期间</span></td>
+            <td data-label="用途"><span>按 Android 要求在前台服务中维持传输，避免切后台中断</span></td>
+            <td data-label="信息处理"><span>仅用于系统状态通知，不涉及信息收集</span></td>
+          </tr>
+          <tr>
+            <td data-label="权限"><span>通知（POST_NOTIFICATIONS，Android 13 及以上）</span></td>
+            <td data-label="使用时机"><span>传输期间</span></td>
+            <td data-label="用途"><span>展示 Android 要求的前台服务通知</span></td>
+            <td data-label="信息处理"><span>不涉及信息收集</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>你可以随时在"系统设置 → 应用 → <mark>【应用名称】</mark> → 权限"中撤回授权。撤回后对应功能停止，但不影响撤回前已进行的处理。</p>
+
+    <h2>四、第三方 SDK 与服务</h2>
+    <p><mark>【二选一，删除不适用的那一段】</mark></p>
+    <div class="box">
+      <p><strong>情况 A：无第三方 SDK。</strong>本应用不包含广告、统计、崩溃上报、推送、支付或第三方登录 SDK，没有任何第三方代码从本应用获取数据。</p>
+    </div>
+    <div class="box">
+      <p><strong>情况 B：集成了 SDK。</strong>本应用集成下列 SDK；在你同意本政策前不会初始化任何 SDK，并已在应用商店的数据安全部分如实披露。</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>SDK</th><th>提供方</th><th>使用目的</th><th>收集的信息</th><th>隐私政策</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="SDK"><span><mark>【如 Firebase Crashlytics】</mark></span></td>
+            <td data-label="提供方"><span><mark>【Google LLC】</mark></span></td>
+            <td data-label="使用目的"><span><mark>【崩溃上报】</mark></span></td>
+            <td data-label="收集的信息"><span><mark>【崩溃堆栈、设备型号、系统版本】</mark></span></td>
+            <td data-label="隐私政策"><span><mark>【URL】</mark></span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>五、商店数据安全声明</h2>
+    <ul>
+      <li><strong>收集的数据：</strong>无。</li>
+      <li><strong>与第三方共享、出售的数据：</strong>无。</li>
+      <li><strong>传输加密：</strong>不适用，因为没有数据传给开发者或任何第三方；实时画面在你的设备之间经局域网直传，由 Wi-Fi 链路自身的加密（WPA2/WPA3）保护。</li>
+      <li><strong>删除请求：</strong>服务器端不存在可删除的数据；本地数据在你清除应用存储或卸载应用时一并删除。</li>
+      <li><strong>广告：</strong>本应用不含广告。</li>
+    </ul>
+
+    <h2>六、存储、保留期限与安全</h2>
+    <ol>
+      <li><strong>无服务器存储。</strong>开发者不运营任何用户数据后端。摄像头画面仅在传输期间存在于设备内存，传输结束即释放。</li>
+      <li><strong>保留期限。</strong>我们不保留任何信息。<mark>【若支持保存录像则保留】</mark>你主动保存的片段或截图写入你自己的相册，由你自行管理。</li>
+      <li><strong>传输安全。</strong>画面在局域网内设备之间直传，不经任何中转服务器。请仅在可信的 Wi-Fi 网络中使用本应用。</li>
+      <li><strong>安全措施。</strong>持续更新应用与依赖、仅申请最小必要权限、不包含任何外传数据的代码。任何系统都无法做到绝对安全，请同时为设备设置锁屏并保持系统更新。</li>
+    </ol>
+
+    <h2>七、你的权利</h2>
+    <p>依据适用的数据保护法律（包括面向欧洲经济区与英国用户的 GDPR/UK GDPR，以及面向加州用户的 CCPA/CPRA），你享有查阅、更正、删除、限制处理、反对、可携带及撤回同意的权利，并有权向监管机构投诉。</p>
+    <p>由于开发者不持有你的任何个人信息，上述多数权利自动得到满足：服务器端不存在可供查阅、更正、导出或删除的记录。如需行使权利或咨询，请发送邮件至 <mark>【你的邮箱】</mark>，我们将在 15 个工作日内答复，且不超过法律要求的时限。</p>
+    <p>你可以随时通过"系统设置 → 应用 → <mark>【应用名称】</mark> → 存储 → 清除数据"或卸载本应用，删除全部本地数据。</p>
+
+    <h2>八、未成年人隐私</h2>
+    <p>本应用不面向儿童，面向 13 岁及以上的一般用户；开发者不会有意收集 13 岁以下（欧洲经济区与英国为 16 岁以下）儿童的个人信息。由于本应用完全不收集个人信息，也不会持有任何儿童的个人信息。如你对儿童使用本应用有疑问，请联系 <mark>【你的邮箱】</mark>。</p>
+
+    <h2>九、跨境传输</h2>
+    <p>开发者不收集个人信息，因此不存在个人信息的跨境传输。</p>
+
+    <h2>十、政策更新</h2>
+    <p>本应用功能或适用法律变化时，我们可能更新本政策。更新版本将在本页面公布并标注新的生效日期；涉及重大变更时，会在生效前于应用内展示，供你查阅。若未来版本开始收集信息，我们会先行更新本政策与数据安全声明，并在需要时重新征得你的同意。</p>
+
+    <h2>十一、联系我们</h2>
+    <div class="box">
+      <p>开发者：<mark>【你的真实姓名】</mark></p>
+      <p>邮箱：<mark>【你的邮箱】</mark></p>
+      <p>我们将在 15 个工作日内答复隐私相关咨询。</p>
     </div>
   </div>
 
-  <!-- ==================== ENGLISH ==================== -->
+  <!-- ============ ENGLISH ============ -->
   <div id="lang-en" style="display:none">
 
-    <div class="lead">
-      <p><strong>In one sentence: your camera feed is never collected by us.</strong> It streams directly between your devices over your local network, and we run no server that could receive it.</p>
-      <p><strong>The App does include advertising and crash-reporting SDKs, and those collect limited technical data.</strong> Below we list exactly what is collected, why, who it is shared with, and how to turn it off.</p>
+    <p>This Privacy Policy explains how <mark>【App Name】</mark> ("the App", "we", "us") handles information when you install and use it. The App is developed and operated by <mark>【Your Full Name】</mark>, an individual developer. By installing or using the App, you confirm that you have read and understood this policy.</p>
+
+    <h2>1. Summary</h2>
+    <div class="box">
+      <p><strong>The App does not collect, store on any server, or share your personal data.</strong></p>
+      <p>It is a local-network tool: your camera stream is sent directly, peer-to-peer, to another device on the same Wi-Fi network. Frames are held in memory only for the duration of the live session and are never uploaded to us or to any third party. No account is required, and no analytics, advertising, or tracking SDK is included.</p>
     </div>
 
-    <h2>1. Scope</h2>
-    <p>This policy applies to <mark>【App Name】</mark> ("the App") distributed through <strong>Google Play</strong>, operated by <mark>【Your Full Name】</mark>, an individual developer.</p>
-    <p>The App is released as different builds for different markets. This policy covers <strong>the Google Play build only</strong>, which includes <strong>Firebase Crashlytics</strong> and an <strong>advertising SDK</strong>. The build distributed to app stores in mainland China uses different SDKs and a separate privacy policy, which governs that build.</p>
-
-    <h2>2. How the core feature handles information</h2>
-    <p>The App is a local-network tool that sends your camera feed in real time to another device on the same Wi-Fi network.</p>
+    <h2>2. Information we do not collect</h2>
     <ul>
-      <li>The stream travels <strong>peer-to-peer</strong> between your devices; no relay server is involved.</li>
-      <li>Frames are processed in memory and released when the session ends — never written to storage, never uploaded.</li>
-      <li><strong>We cannot access your camera feed</strong> and keep no recording of it.</li>
-      <li>No account is required and no account system exists.</li>
+      <li>Name, email address, phone number, postal address, or account identifiers;</li>
+      <li>Precise or approximate location coordinates;</li>
+      <li>Device identifiers such as IMEI, Android ID, Advertising ID, or MAC address;</li>
+      <li>Contacts, SMS, call logs, calendar, or clipboard contents;</li>
+      <li>The list of apps installed on your device;</li>
+      <li>Photos, videos, or camera frames sent to any server;</li>
+      <li>Browsing history, search history, or interaction logs transmitted off your device.</li>
     </ul>
-    <p>For this core feature we genuinely do not collect, store, or share any content.</p>
+    <p>Because we do not collect personal data, we do not sell, rent, trade, or share it, and we do not transfer it internationally.</p>
 
-    <h2>3. What the third-party SDKs collect</h2>
-    <p>To diagnose crashes and serve ads, the App includes the SDKs below. Each processes data independently, within these limits. <strong>None of them is initialized before you accept this policy.</strong></p>
+    <h2>3. Permissions and why we need them</h2>
+    <p>Permissions are requested only when you use the feature that needs them, and the purpose is shown before the system dialog appears. Denying a permission disables only that feature.</p>
 
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>SDK</th><th>Provider</th><th>Purpose</th><th>Data collected</th></tr>
+          <tr><th>Permission</th><th>When used</th><th>Purpose</th><th>How data is handled</th></tr>
         </thead>
-        <tbody>
-          <tr>
-            <td data-label="SDK"><span><strong>Firebase Crashlytics</strong></span></td>
-            <td data-label="Provider"><span>Google LLC (Ireland)</span></td>
-            <td data-label="Purpose"><span>Crash and error diagnosis, to locate and fix issues that cause the App to quit unexpectedly</span></td>
-            <td data-label="Data">
-              <span>Crash stack traces and exception logs</span>
-              <span>App version, device model, OS version</span>
-              <span>Time of crash; Firebase Installation ID (randomly generated, not tied to any account)</span>
-            </td>
-          </tr>
-          <tr>
-            <td data-label="SDK"><span><strong><mark>【Advertising SDK, e.g. Google AdMob】</mark></strong></span></td>
-            <td data-label="Provider"><span><mark>【Google LLC】</mark></span></td>
-            <td data-label="Purpose"><span>Serve ads, measure ad performance, prevent ad fraud</span></td>
-            <td data-label="Data">
-              <span>Android Advertising ID (AAID, user-resettable)</span>
-              <span>IP address (used for approximate, city-level location)</span>
-              <span>In-app interactions with ads, such as impressions and clicks</span>
-              <span>Diagnostics (startup time, hangs, battery use, other performance data)</span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>These SDKs do <strong>not</strong> receive your camera feed, contacts, SMS, photos, precise location coordinates, or account credentials.</p>
-    <p>The advertising SDK uses the Advertising ID for advertising purposes only and <strong>does not connect it to your name, email, or other personally identifiable information, nor to persistent device identifiers such as IMEI or MAC address</strong>.</p>
-
-    <h2>4. Permissions</h2>
-    <p>Permissions are requested only when you use the feature that needs them. Denying one disables only that feature.</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Permission</th><th>Purpose</th><th>Notes</th></tr></thead>
         <tbody>
           <tr>
             <td data-label="Permission"><span>Camera (CAMERA)</span></td>
-            <td data-label="Purpose"><span>Capture the live feed you want to send</span></td>
-            <td data-label="Notes"><span>Processed in memory and sent peer-to-peer; never stored or uploaded</span></td>
+            <td data-label="When used"><span>When you start streaming</span></td>
+            <td data-label="Purpose"><span>Capture the live camera feed you want to send</span></td>
+            <td data-label="Handling"><span>Processed in memory and sent peer-to-peer on the local network; never stored or uploaded</span></td>
           </tr>
           <tr>
-            <td data-label="Permission"><span>Nearby Wi-Fi devices (NEARBY_WIFI_DEVICES)</span></td>
-            <td data-label="Purpose"><span>Discover and connect to the receiving device on the same network</span></td>
-            <td data-label="Notes"><span>Android 13+; local discovery only, no device information leaves the device</span></td>
+            <td data-label="Permission"><span>Nearby Wi-Fi devices (NEARBY_WIFI_DEVICES, Android 13+)</span></td>
+            <td data-label="When used"><span>When you search for or connect to a receiver</span></td>
+            <td data-label="Purpose"><span>Discover and connect to devices on the same Wi-Fi network</span></td>
+            <td data-label="Handling"><span>Used only for local discovery and connection; no device information is read out or transmitted</span></td>
           </tr>
           <tr>
-            <td data-label="Permission"><span>Precise location (ACCESS_FINE_LOCATION)</span></td>
-            <td data-label="Purpose"><span>Required by Android 12 and lower for any Wi-Fi scanning</span></td>
-            <td data-label="Notes"><span>Not requested on Android 13+; coordinates are never read, stored, or transmitted</span></td>
+            <td data-label="Permission"><span>Precise location (ACCESS_FINE_LOCATION, Android 12 and lower only)</span></td>
+            <td data-label="When used"><span>Only on Android 12 and lower, when scanning for receivers</span></td>
+            <td data-label="Purpose"><span>Older Android versions require this permission for any Wi-Fi scanning API. On Android 13 and above the App does <strong>not</strong> request it</span></td>
+            <td data-label="Handling"><span>The App never reads, stores, or transmits coordinates and does not use them to locate you</span></td>
           </tr>
           <tr>
-            <td data-label="Permission"><span>Network state (ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_STATE)</span></td>
-            <td data-label="Purpose"><span>Maintain the local connection; let the ad SDK load ads</span></td>
-            <td data-label="Notes"><span>Used on-device only</span></td>
+            <td data-label="Permission"><span>Wi-Fi and network state (ACCESS_WIFI_STATE, CHANGE_WIFI_STATE, ACCESS_NETWORK_STATE)</span></td>
+            <td data-label="When used"><span>Throughout a session</span></td>
+            <td data-label="Purpose"><span>Establish and maintain the local connection, check network availability</span></td>
+            <td data-label="Handling"><span>Used on-device only</span></td>
           </tr>
           <tr>
-            <td data-label="Permission"><span>Foreground service (FOREGROUND_SERVICE, plus CAMERA and CONNECTED_DEVICE subtypes)</span></td>
-            <td data-label="Purpose"><span>Keep streaming when the App is backgrounded</span></td>
-            <td data-label="Notes"><span>Used only for the status notification</span></td>
+            <td data-label="Permission"><span>Foreground service (FOREGROUND_SERVICE, FOREGROUND_SERVICE_CAMERA, FOREGROUND_SERVICE_CONNECTED_DEVICE)</span></td>
+            <td data-label="When used"><span>While streaming</span></td>
+            <td data-label="Purpose"><span>Keep the stream alive in the background, as Android requires</span></td>
+            <td data-label="Handling"><span>Used only for the system status notification; no data collection</span></td>
           </tr>
           <tr>
-            <td data-label="Permission"><span>Notifications (POST_NOTIFICATIONS)</span></td>
-            <td data-label="Purpose"><span>Show the foreground service notification</span></td>
-            <td data-label="Notes"><span>Android 13+</span></td>
-          </tr>
-          <tr>
-            <td data-label="Permission"><span>Advertising ID (AD_ID) <span class="chip">normal permission</span></span></td>
-            <td data-label="Purpose"><span>Allows the ad SDK to read the Advertising ID for serving and measuring ads</span></td>
-            <td data-label="Notes"><span>No user prompt; the ID can be reset or deleted in system settings</span></td>
+            <td data-label="Permission"><span>Notifications (POST_NOTIFICATIONS, Android 13+)</span></td>
+            <td data-label="When used"><span>While streaming</span></td>
+            <td data-label="Purpose"><span>Show the ongoing streaming notification required by Android</span></td>
+            <td data-label="Handling"><span>No data collection</span></td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <h2>5. Ads and your choices</h2>
+    <p>You can revoke any permission at any time in Android Settings → Apps → <mark>【App Name】</mark> → Permissions.</p>
 
-    <h3>5.1 What ads you may see</h3>
-    <p>Ads are served through a third-party advertising SDK. Depending on your consent state and system settings, ads may be <strong>personalized</strong> (inferred from your interests) or <strong>non-personalized</strong> (based on current context only, not past behavior).</p>
-
-    <h3>5.2 How to turn off personalized ads</h3>
-    <p>Any one of the following stops us from using the Advertising ID to build an interest profile:</p>
-    <ol>
-      <li><strong>System level:</strong> Android Settings → Google → Ads → Delete advertising ID / Opt out of Ads Personalization. Once opted out, the app receives a string of zeros instead of your ID.</li>
-      <li><strong>In-app:</strong> Settings → Privacy settings → Personalized ads, switch off. Where required by your region, this same entry point lets you change or withdraw consent.</li>
-      <li><strong>By email:</strong> send a request to <mark>【your email】</mark>.</li>
-    </ol>
-    <p>You will still see ads after opting out; they will simply be less relevant. You will not see more of them.</p>
-
-    <h3>5.3 Users in the EEA, the UK, and Switzerland</h3>
-    <p>If you are in the European Economic Area, the United Kingdom, or Switzerland, the App asks for your consent through a <strong>Google-certified consent management platform (Google UMP SDK)</strong> before using identifiers such as the Advertising ID. You can choose purposes and vendors individually. You may reopen that form at any time via Settings → Privacy settings to change or withdraw your choices. Withdrawal does not affect processing carried out beforehand.</p>
-
-    <h3>5.4 California and other U.S. state residents</h3>
-    <p>We do <strong>not sell</strong> your personal information, and we do not "share" it for cross-context behavioral advertising unless you expressly consent to personalized ads. You may exercise your opt-out right as described in section 5.2.</p>
-
-    <h2>6. Data safety declaration</h2>
-    <p>The table below matches what we declare in the Google Play Data safety section, and can be used to cross-check it.</p>
+    <h2>4. Third-party SDKs and services</h2>
+    <p><mark>【Choose one and delete the other】</mark></p>
+    <div class="box">
+      <p><strong>Option A — no third-party SDK:</strong> The App contains no advertising, analytics, crash-reporting, push, payment, or third-party login SDK.</p>
+    </div>
+    <div class="box">
+      <p><strong>Option B — SDKs present:</strong> The SDKs below are included. No SDK is initialized before you accept this policy, and each is disclosed in the store's data safety section.</p>
+    </div>
 
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>Data type</th><th>Collected</th><th>Purpose</th><th>Shared</th><th>Required</th></tr>
+          <tr><th>SDK</th><th>Provider</th><th>Purpose</th><th>Data collected</th><th>Provider policy</th></tr>
         </thead>
         <tbody>
           <tr>
-            <td data-label="Data type"><span>Approximate location (derived from IP)</span></td>
-            <td data-label="Collected"><span>Yes</span></td>
-            <td data-label="Purpose"><span>Advertising or marketing</span></td>
-            <td data-label="Shared"><span>Yes, with ad providers</span></td>
-            <td data-label="Required"><span>Optional</span></td>
-          </tr>
-          <tr>
-            <td data-label="Data type"><span>Device or other IDs (Advertising ID)</span></td>
-            <td data-label="Collected"><span>Yes</span></td>
-            <td data-label="Purpose"><span>Advertising or marketing; fraud prevention</span></td>
-            <td data-label="Shared"><span>Yes, with ad providers</span></td>
-            <td data-label="Required"><span>Optional</span></td>
-          </tr>
-          <tr>
-            <td data-label="Data type"><span>In-app interactions (ad impressions, clicks)</span></td>
-            <td data-label="Collected"><span>Yes</span></td>
-            <td data-label="Purpose"><span>Advertising or marketing; analytics</span></td>
-            <td data-label="Shared"><span>Yes, with ad providers</span></td>
-            <td data-label="Required"><span>Optional</span></td>
-          </tr>
-          <tr>
-            <td data-label="Data type"><span>Crash logs</span></td>
-            <td data-label="Collected"><span>Yes</span></td>
-            <td data-label="Purpose"><span>App functionality (diagnosis and repair)</span></td>
-            <td data-label="Shared"><span>Yes, with Google (Crashlytics)</span></td>
-            <td data-label="Required"><span>Required</span></td>
-          </tr>
-          <tr>
-            <td data-label="Data type"><span>Diagnostics (performance, hangs, battery)</span></td>
-            <td data-label="Collected"><span>Yes</span></td>
-            <td data-label="Purpose"><span>Analytics; advertising or marketing</span></td>
-            <td data-label="Shared"><span>Yes</span></td>
-            <td data-label="Required"><span>Optional</span></td>
-          </tr>
-          <tr>
-            <td data-label="Data type"><span>Camera feed</span></td>
-            <td data-label="Collected"><span>No</span></td>
-            <td data-label="Purpose"><span>—</span></td>
-            <td data-label="Shared"><span>No</span></td>
-            <td data-label="Required"><span>—</span></td>
-          </tr>
-          <tr>
-            <td data-label="Data type"><span>Precise location, contacts, SMS, photos, health data</span></td>
-            <td data-label="Collected"><span>No</span></td>
-            <td data-label="Purpose"><span>—</span></td>
-            <td data-label="Shared"><span>No</span></td>
-            <td data-label="Required"><span>—</span></td>
+            <td data-label="SDK"><span><mark>【e.g. Firebase Crashlytics】</mark></span></td>
+            <td data-label="Provider"><span><mark>【Google LLC】</mark></span></td>
+            <td data-label="Purpose"><span><mark>【Crash reporting】</mark></span></td>
+            <td data-label="Data"><span><mark>【Stack trace, device model, OS version】</mark></span></td>
+            <td data-label="Policy"><span><mark>【URL】</mark></span></td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <p><strong>Security:</strong> data transmitted by these SDKs is encrypted in transit using HTTPS/TLS. <strong>Deletion:</strong> the App has no account system and no server-side profile of you; to delete your Advertising ID, reset or delete it in system settings (see 5.2).</p>
-
-    <h2>7. Storage and retention</h2>
+    <h2>5. Data safety declaration</h2>
     <ul>
-      <li><strong>Camera feed:</strong> not stored; released when the session ends.</li>
-      <li><strong>Crashlytics data:</strong> retained by Google under its policy, with a default retention period of about 90 days, then deleted once crashes have been attributed.</li>
-      <li><strong>Advertising data:</strong> retained by the ad provider under its privacy policy, typically for ad measurement and fraud prevention.</li>
-      <li><strong>Our own systems:</strong> we keep no user database and no records identifying you.</li>
+      <li><strong>Data collected:</strong> none.</li>
+      <li><strong>Data shared or sold:</strong> none.</li>
+      <li><strong>Encryption in transit:</strong> not applicable, because no data is transmitted to us or to any third party. The stream travels directly between your devices, protected by the Wi-Fi link's own encryption (WPA2/WPA3).</li>
+      <li><strong>Deletion request:</strong> no server-side data exists to delete. All local data is removed when you clear the App's storage or uninstall it.</li>
+      <li><strong>Ads:</strong> the App contains no advertising.</li>
     </ul>
 
-    <h2>8. Your rights</h2>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Right</th><th>How to exercise it</th></tr></thead>
-        <tbody>
-          <tr><td data-label="Right"><span>Information and access</span></td><td data-label="How"><span>This policy and the table in section 6; email us for anything specific</span></td></tr>
-          <tr><td data-label="Right"><span>Withdraw consent</span></td><td data-label="How"><span>Settings → Privacy settings, or revoke the relevant permission in system settings</span></td></tr>
-          <tr><td data-label="Right"><span>Object to / opt out of personalized ads</span></td><td data-label="How"><span>See the three methods in section 5.2</span></td></tr>
-          <tr><td data-label="Right"><span>Deletion</span></td><td data-label="How"><span>Clear app data or uninstall; reset or delete the Advertising ID in system settings</span></td></tr>
-          <tr><td data-label="Right"><span>Complaint</span></td><td data-label="How"><span>Email <mark>【your email】</mark>; we reply within 15 working days. You may also complain to your local supervisory authority.</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+    <h2>6. Storage, retention, and security</h2>
+    <ol>
+      <li><strong>No server storage.</strong> We operate no backend for user data. Frames exist only in device memory during a session.</li>
+      <li><strong>Retention.</strong> We retain nothing. <mark>【Keep if the App can save recordings】</mark>Clips or snapshots you choose to save go to your own gallery and stay under your control.</li>
+      <li><strong>Transport security.</strong> The stream is exchanged directly between devices with no relay server. Use the App only on Wi-Fi networks you trust.</li>
+      <li><strong>Safeguards.</strong> We keep the App updated, request the minimum permissions, and include no code that exfiltrates data. No system is perfectly secure, so please also keep your device locked and updated.</li>
+    </ol>
 
-    <h2>9. Children</h2>
-    <p>The App is not directed to children. It is intended for users aged 13 and over (16 and over in the EEA and the UK). We do not knowingly collect personal information from children and do not knowingly serve personalized ads to them through the advertising SDK. If you are a guardian and believe a child has used the App without consent, contact <mark>【your email】</mark> and we will help.</p>
+    <h2>7. Your rights</h2>
+    <p>Under applicable data protection laws, including the GDPR/UK GDPR in the EEA and the UK and the CCPA/CPRA in California, you have rights of access, correction, deletion, restriction, objection, portability, and withdrawal of consent, and the right to lodge a complaint with a supervisory authority.</p>
+    <p>Because we hold no personal data, most of these rights are satisfied automatically. To exercise a right, email <mark>【your email】</mark>; we respond within 15 working days, and in any event within the timeframe required by law.</p>
+    <p>You can delete all local App data via Android Settings → Apps → <mark>【App Name】</mark> → Storage → Clear data, or by uninstalling the App.</p>
 
-    <h2>10. International transfers</h2>
-    <p>Data processed by Crashlytics and the advertising SDK may be handled outside your country (for example in the EU or the United States), transferred under mechanisms such as Google's standard contractual clauses. Your camera feed is not transferred internationally, because it never leaves your devices and your local network.</p>
+    <h2>8. Children's privacy</h2>
+    <p>The App is not directed to children and is intended for users aged 13 and over. We do not knowingly collect personal data from children under 13 (under 16 in the EEA/UK). Because the App collects no personal data at all, no such data can be held. If you have a concern, contact <mark>【your email】</mark>.</p>
 
-    <h2>11. Changes to this policy</h2>
-    <p>We update this policy when we add or remove an SDK, change what we collect, or when applicable law changes, and we publish a new version number and effective date. Where the purpose, means, or categories of processing change, we tell you prominently in the App before the change takes effect and ask for your consent again. If you disagree, you may stop using the App and uninstall it.</p>
+    <h2>9. International transfers</h2>
+    <p>We do not transfer personal data across borders, because we do not collect any.</p>
 
-    <h2>12. Contact</h2>
+    <h2>10. Changes to this policy</h2>
+    <p>We may update this policy when the App's features or applicable law change. The revised version will be published here with a new effective date and, where the change is material, shown in-app before it takes effect. If a future version begins collecting data, we will update this policy and the data safety declaration first and ask for your consent where required.</p>
+
+    <h2>11. Contact</h2>
     <div class="box">
       <p>Developer: <mark>【Your Full Name】</mark></p>
       <p>Email: <mark>【your email】</mark></p>
-      <p>We respond to privacy requests within 15 working days.</p>
+      <p>We reply to privacy inquiries within 15 working days.</p>
     </div>
   </div>
 
-  <footer id="foot">本政策适用于 Google Play 分发版本 · This policy applies to the Google Play build.</footer>
+  <footer id="foot">版本 1.0 · 生效日期 <mark>【YYYY-MM-DD】</mark></footer>
 
 </div>
 <script>
+var TEXTS = {
+  zh: { title:'隐私政策', app:'适用应用：', dev:'开发者：', date:'版本 1.0 · 生效日期 ', foot:'版本 1.0 · 生效日期 ' },
+  en: { title:'Privacy Policy', app:'App: ', dev:'Developer: ', date:'Version 1.0 · Effective ', foot:'Version 1.0 · Effective ' }
+};
 function setLang(lang){
   var zh=document.getElementById('lang-zh'), en=document.getElementById('lang-en');
   var bZh=document.getElementById('btn-zh'), bEn=document.getElementById('btn-en');
   if(lang==='en'){ zh.style.display='none'; en.style.display='block'; bEn.classList.add('on'); bZh.classList.remove('on'); }
   else { en.style.display='none'; zh.style.display='block'; bZh.classList.add('on'); bEn.classList.remove('on'); }
   document.documentElement.lang = (lang==='en'?'en':'zh-CN');
-  document.getElementById('title').textContent = (lang==='en'?'Privacy Policy':'隐私政策');
-  document.getElementById('m-app').innerHTML = (lang==='en'?'App: ':'适用应用：') + '<mark>【App Name】</mark>';
-  document.getElementById('m-dev').innerHTML = (lang==='en'?'Developer: ':'开发者：') + '<mark>【Your Full Name】</mark>' + (lang==='en'?' (individual developer)':'（个人开发者）');
-  document.getElementById('m-date').innerHTML = (lang==='en'?'Version 2.0 · Effective ':'版本 2.0 · 生效日期 ') + '<mark>【YYYY-MM-DD】</mark>';
+  document.getElementById('title').textContent = TEXTS[lang].title;
+  document.getElementById('meta-app').innerHTML = TEXTS[lang].app + '<mark>【App Name】</mark>';
+  document.getElementById('meta-dev').innerHTML = TEXTS[lang].dev + '<mark>【Your Full Name】</mark>';
   window.scrollTo(0,0);
 }
 </script>
