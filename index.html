@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy</title>
+<style>
+:root{
+  --ink:#16181d;--sub:#61656e;--line:#e3e5ea;--bg:#fff;--box:#f4f6fa;--accent:#1a5cff;
+  --ph:#2f6bff;--tag:#eef2ff;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ink:#e9eaee;--sub:#9aa0aa;--line:#33363d;--bg:#0f1013;--box:#1c1e24;--accent:#7ba4ff;
+    --ph:#8fb2ff;--tag:#1b2130;
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",sans-serif;
+  font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+.wrap{max-width:800px;margin:0 auto;padding:22px 18px 46px;}
+.head{padding:6px 2px 16px;}
+.head h1{margin:0 0 6px;font-size:22px;line-height:1.4;}
+.head .meta{color:var(--sub);font-size:12.5px;line-height:1.95;}
+.switch{display:flex;gap:8px;margin:14px 0 2px;}
+.switch button{
+  border:1px solid var(--line);background:var(--box);color:var(--ink);border-radius:999px;
+  padding:5px 16px;font-size:12.5px;font-family:inherit;cursor:pointer;
+}
+.switch button.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+h2{font-size:16px;margin:30px 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line);line-height:1.5;}
+h2:first-of-type{margin-top:6px;}
+h3{font-size:15px;margin:20px 0 4px;}
+p{margin:0 0 12px;}
+ul,ol{margin:0 0 14px;padding-left:1.25em;}
+li{margin-bottom:7px;}
+mark{background:none;color:var(--ph);border-bottom:1px dashed currentColor;padding:0;font-style:normal;}
+.box{background:var(--box);border-radius:10px;padding:14px 16px;margin:12px 0 18px;font-size:15px;}
+.box p{margin:0 0 6px;}
+.box p:last-child{margin:0;}
+.lead{background:var(--tag);border-radius:10px;padding:14px 16px;margin:12px 0 18px;font-size:15px;}
+.lead p{margin:0 0 6px;}
+.lead p:last-child{margin:0;}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 16px;}
+table{width:100%;border-collapse:collapse;font-size:14px;}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left;}
+th{background:var(--box);font-weight:600;font-size:13px;}
+td span{display:block;}
+.chip{display:inline-block;background:var(--tag);border-radius:5px;padding:0 5px;font-size:12px;}
+small{color:var(--sub);font-size:12.5px;}
+@media (max-width:620px){
+  table{display:block;}
+  thead{display:none;}
+  tbody,tr,td{display:block;width:100%;}
+  tr{border:1px solid var(--line);border-radius:10px;margin-bottom:12px;}
+  tr:last-child{margin-bottom:0;}
+  td{border:0;padding:8px 14px;}
+  td + td{border-top:1px dashed var(--line);}
+  td::before{
+    content:attr(data-label);display:block;font-size:11px;letter-spacing:.5px;
+    color:var(--sub);margin-bottom:1px;font-weight:600;
+  }
+}
+footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:var(--sub);font-size:12.5px;line-height:1.9;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1 id="title">Privacy Policy</h1>
+    <div class="meta">
+      <span id="m-app">App: CameraTransfer</span><br>
+      <span id="m-dev">Developer: oudengding (individual developer)</span><br>
+      <span id="m-date">Version 3.0 · Effective 2026-12-10</span>
+    </div>
+
+  </div>
+
+  <!-- ==================== PRIVACY POLICY ==================== -->
+
+    <div class="lead">
+      <p><strong>In one sentence: your camera feed is never collected by us.</strong> It streams directly between your devices over your local network, and we run no server that could receive it.</p>
+      <p><strong>The App does include advertising and crash reporting, and those collect limited technical data.</strong> Below we list exactly what is collected, why, who it is shared with, and how you can control or turn it off.</p>
+    </div>
+
+    <h2>1. How the core feature handles information</h2>
+    <p>The App is a local-network tool that sends your camera feed in real time to another device on the same Wi-Fi network.</p>
+    <ul>
+      <li>The stream travels <strong>peer-to-peer</strong> between your devices; no relay server is involved.</li>
+      <li>Frames are processed in memory and released when the session ends — never written to storage, never uploaded.</li>
+      <li><strong>We cannot access your camera feed</strong> and keep no recording of it.</li>
+      <li>No account is required and no account system exists.</li>
+    </ul>
+    <p>For this core feature we genuinely do not collect, store, or share any content.</p>
+
+    <h2>2. Third-party SDKs and what they collect</h2>
+    <p>To diagnose crashes, serve ads, and manage consent, the App includes the SDKs below. Each acts as an independent data controller within these limits. <strong>Neither Crashlytics nor AdMob is initialized before you accept this policy, and neither collects anything in advance.</strong></p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>SDK</th><th>Provider</th><th>Purpose</th><th>Data collected</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="SDK"><span><strong>Firebase Crashlytics</strong></span></td>
+            <td data-label="Provider"><span>Google LLC (Ireland)</span></td>
+            <td data-label="Purpose"><span>Crash and error diagnosis, to locate and fix issues that cause the App to quit unexpectedly</span></td>
+            <td data-label="Data">
+              <span>Crash stack traces and exception logs</span>
+              <span>App version, device model, OS version</span>
+              <span>Time of crash; Firebase Installation ID (randomly generated, not tied to any account)</span>
+            </td>
+          </tr>
+          <tr>
+            <td data-label="SDK"><span><strong>Google AdMob (Google Mobile Ads SDK)</strong></span></td>
+            <td data-label="Provider"><span>Google LLC (Ireland / United States)</span></td>
+            <td data-label="Purpose"><span>Serve ads, measure ad performance, prevent ad fraud</span></td>
+            <td data-label="Data">
+              <span>Android Advertising ID (AAID, user-resettable)</span>
+              <span>IP address (used for approximate, city-level location)</span>
+              <span>In-app interactions with ads, such as impressions and clicks</span>
+              <span>Diagnostics (startup time, hangs, battery use, other performance data)</span>
+              <span>Device model, OS version, app version, language, approximate time zone</span>
+            </td>
+          </tr>
+          <tr>
+            <td data-label="SDK"><span><strong>Google UMP SDK</strong> <span class="chip">consent</span></span></td>
+            <td data-label="Provider"><span>Google LLC</span></td>
+            <td data-label="Purpose"><span>Show the consent form where required, and record and pass on your choices</span></td>
+            <td data-label="Data">
+              <span>No personal information collected</span>
+              <span>Stores your consent choices locally (IAB TCF keys) to decide whether ads may be requested</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>The App currently uses <strong>Google AdMob only, with no third-party ad network mediation</strong>. If mediation is added later, this policy will list the networks and their privacy policy links, and you will be notified as described in section 10.</p>
+    <p>These SDKs do <strong>not</strong> receive your camera feed, contacts, SMS, photos, precise location coordinates, or account credentials.</p>
+    <p>AdMob uses the Advertising ID for advertising purposes only and <strong>does not connect it to your name, email, or other personally identifiable information, nor to persistent device identifiers such as IMEI or MAC address</strong>.</p>
+
+    <h2>3. Permissions</h2>
+    <p>Permissions are requested only when you use the feature that needs them. Denying one disables only that feature.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>Purpose</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="Permission"><span>Camera (CAMERA)</span></td>
+            <td data-label="Purpose"><span>Capture the live feed you want to send</span></td>
+            <td data-label="Notes"><span>Processed in memory and sent peer-to-peer; never stored or uploaded</span></td>
+          </tr>
+          <tr>
+            <td data-label="Permission"><span>Nearby Wi-Fi devices (NEARBY_WIFI_DEVICES)</span></td>
+            <td data-label="Purpose"><span>Discover and connect to the receiving device on the same network</span></td>
+            <td data-label="Notes"><span>Android 13+; local discovery only, no device information leaves the device</span></td>
+          </tr>
+          <tr>
+            <td data-label="Permission"><span>Precise location (ACCESS_FINE_LOCATION)</span></td>
+            <td data-label="Purpose"><span>Required by Android 12 and lower for any Wi-Fi scanning</span></td>
+            <td data-label="Notes"><span>Not requested on Android 13+; coordinates are never read, stored, or transmitted</span></td>
+          </tr>
+          <tr>
+            <td data-label="Permission"><span>Network state (ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_STATE)</span></td>
+            <td data-label="Purpose"><span>Maintain the local connection; let the ad SDK load ads</span></td>
+            <td data-label="Notes"><span>Used on-device only</span></td>
+          </tr>
+          <tr>
+            <td data-label="Permission"><span>Foreground service (FOREGROUND_SERVICE, plus CAMERA and CONNECTED_DEVICE subtypes)</span></td>
+            <td data-label="Purpose"><span>Keep streaming when the App is backgrounded</span></td>
+            <td data-label="Notes"><span>Used only for the status notification</span></td>
+          </tr>
+          <tr>
+            <td data-label="Permission"><span>Notifications (POST_NOTIFICATIONS)</span></td>
+            <td data-label="Purpose"><span>Show the foreground service notification</span></td>
+            <td data-label="Notes"><span>Android 13+</span></td>
+          </tr>
+          <tr>
+            <td data-label="Permission"><span>Advertising ID (AD_ID) <span class="chip">normal permission</span></span></td>
+            <td data-label="Purpose"><span>Allows AdMob to read the Advertising ID for serving and measuring ads</span></td>
+            <td data-label="Notes"><span>No user prompt; the ID can be reset or deleted in system settings</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>4. Ads and your choices</h2>
+
+    <h3>4.1 What ads you may see</h3>
+    <p>Ads are served through Google AdMob. Depending on your consent state and system settings, ads may be <strong>personalized</strong> (inferred from your interests) or <strong>non-personalized</strong> (based on current context only, not past behavior).</p>
+
+    <h3>4.2 How to turn off personalized ads</h3>
+    <p>Any one of the following stops us from using the Advertising ID to build an interest profile:</p>
+    <ol>
+      <li><strong>System level:</strong> Android Settings → Google → Ads → Delete advertising ID / Opt out of Ads Personalization. Once opted out, the app receives a string of zeros instead of your ID.</li>
+      <li><strong>In-app:</strong> Settings → Ad settings, to change your consent choices; where applicable in your region, this entry reopens the consent form.</li>
+      <li><strong>By email:</strong> send a request to oudengding@gmail.com.</li>
+    </ol>
+    <p>You will still see ads after opting out; they will simply be less relevant. You will not see more of them.</p>
+
+    <h3>4.3 Users in the EEA, the UK, and Switzerland</h3>
+    <p>If you are in the European Economic Area, the United Kingdom, or Switzerland, the App asks for your consent through a <strong>Google-certified consent management platform (Google UMP SDK, following IAB TCF v2.2)</strong> before using identifiers such as the Advertising ID. You may choose <strong>purposes and vendors individually</strong>, or refuse outright; if you refuse, you will only see non-personalized ads.</p>
+    <p>You may reopen that form at any time via <strong>Settings → Ad settings</strong> to change or withdraw your choices. Withdrawal does not affect processing carried out beforehand.</p>
+    <p>No ad request is made before consent is obtained.</p>
+
+    <h3>4.4 California and other U.S. state residents</h3>
+    <p>We do <strong>not sell</strong> your personal information, and we do not "share" it for cross-context behavioral advertising unless you expressly consent to personalized ads. You may exercise your opt-out right as described in section 4.2.</p>
+
+    <h3>4.5 Crash reporting</h3>
+    <p>Crash reporting is <strong>on by default</strong>, so that faults can be located and fixed. Crashlytics collects crash stack traces, device model and OS version, app version, and the runtime state at the moment of the crash (such as memory usage and recent steps), and does <strong>not</strong> collect camera frames, video content, or location. The data is used to measure crash frequency and reproduce faults, and is not linked to your identity.</p>
+    <p>This collection is <strong>on by default</strong>. You can turn it off under <strong>About → Crash reports</strong>; the setting on your device is updated immediately — crashes during the current run are kept on the device only, and <strong>reporting stops completely once you restart the App</strong>. Turning it back on resumes collection immediately and uploads any reports buffered in the meantime.</p>
+
+    <h2>5. Consistency with the Google Play Data safety section</h2>
+    <p>The table below matches what we declare in the Google Play Data safety section, and can be used to cross-check it.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Data type</th><th>Collected</th><th>Purpose</th><th>Shared</th><th>Required</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Data type"><span>Approximate location (derived from IP)</span></td>
+            <td data-label="Collected"><span>Yes</span></td>
+            <td data-label="Purpose"><span>Advertising or marketing</span></td>
+            <td data-label="Shared"><span>Yes, with ad providers</span></td>
+            <td data-label="Required"><span>Optional</span></td>
+          </tr>
+          <tr>
+            <td data-label="Data type"><span>Device or other IDs (Advertising ID)</span></td>
+            <td data-label="Collected"><span>Yes</span></td>
+            <td data-label="Purpose"><span>Advertising or marketing; fraud prevention</span></td>
+            <td data-label="Shared"><span>Yes, with ad providers</span></td>
+            <td data-label="Required"><span>Optional</span></td>
+          </tr>
+          <tr>
+            <td data-label="Data type"><span>In-app interactions (ad impressions, clicks)</span></td>
+            <td data-label="Collected"><span>Yes</span></td>
+            <td data-label="Purpose"><span>Advertising or marketing; analytics</span></td>
+            <td data-label="Shared"><span>Yes, with ad providers</span></td>
+            <td data-label="Required"><span>Optional</span></td>
+          </tr>
+          <tr>
+            <td data-label="Data type"><span>Crash logs</span></td>
+            <td data-label="Collected"><span>Yes</span></td>
+            <td data-label="Purpose"><span>App functionality (diagnosis and repair)</span></td>
+            <td data-label="Shared"><span>Yes, with Google (Crashlytics)</span></td>
+            <td data-label="Required"><span>Optional (on by default, can be turned off in About)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Data type"><span>Diagnostics (performance, hangs, battery)</span></td>
+            <td data-label="Collected"><span>Yes</span></td>
+            <td data-label="Purpose"><span>Analytics; advertising or marketing</span></td>
+            <td data-label="Shared"><span>Yes</span></td>
+            <td data-label="Required"><span>Optional</span></td>
+          </tr>
+          <tr>
+            <td data-label="Data type"><span>Camera feed</span></td>
+            <td data-label="Collected"><span>No</span></td>
+            <td data-label="Purpose"><span>—</span></td>
+            <td data-label="Shared"><span>No</span></td>
+            <td data-label="Required"><span>—</span></td>
+          </tr>
+          <tr>
+            <td data-label="Data type"><span>Precise location, contacts, SMS, photos, health data</span></td>
+            <td data-label="Collected"><span>No</span></td>
+            <td data-label="Purpose"><span>—</span></td>
+            <td data-label="Shared"><span>No</span></td>
+            <td data-label="Required"><span>—</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>Security:</strong> data transmitted by these SDKs is encrypted in transit using HTTPS/TLS. <strong>Deletion:</strong> the App has no account system and no server-side profile of you; the Advertising ID can be reset or deleted in system settings (see 4.2); crash collection can be stopped under About, and you may email us to have existing crash data deleted.</p>
+
+    <h2>6. Storage and retention</h2>
+    <ul>
+      <li><strong>Camera feed:</strong> not stored; released when the session ends.</li>
+      <li><strong>Crashlytics data:</strong> retained by Google under its policy, about 90 days by default, then deleted once crashes have been attributed.</li>
+      <li><strong>Advertising data:</strong> retained by Google under its advertising policies for measurement and fraud prevention.</li>
+      <li><strong>Consent records:</strong> stored only on your device, cleared when you uninstall the App.</li>
+      <li><strong>Our own systems:</strong> we keep no user database and no records identifying you.</li>
+    </ul>
+
+    <h2>7. Your rights</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Right</th><th>How to exercise it</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Right"><span>Information and access</span></td><td data-label="How"><span>This policy and the table in section 5; email us for anything specific</span></td></tr>
+          <tr><td data-label="Right"><span>Withdraw consent</span></td><td data-label="How"><span>Settings → Ad settings (reopens the consent form); turn off crash reporting under About; or revoke the relevant permission in system settings</span></td></tr>
+          <tr><td data-label="Right"><span>Object to / opt out of personalized ads</span></td><td data-label="How"><span>See the three methods in section 4.2</span></td></tr>
+          <tr><td data-label="Right"><span>Deletion</span></td><td data-label="How"><span>Clear app data or uninstall; reset or delete the Advertising ID in system settings; or email us to have crash data deleted</span></td></tr>
+          <tr><td data-label="Right"><span>Complaint</span></td><td data-label="How"><span>Email oudengding@gmail.com; we reply within 15 working days. You may also complain to your local data protection authority.</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>8. Children</h2>
+    <p>The App is not directed to children. It is intended for users aged 13 and over (16 and over in the EEA and the UK). We do not knowingly collect personal information from children and do not knowingly serve personalized ads to them through AdMob. If you are a guardian and believe a child has used the App without consent, contact oudengding@gmail.com and we will help.</p>
+
+    <h2>9. International transfers</h2>
+    <p>Data processed by Crashlytics and AdMob may be handled outside your country (for example in the EU or the United States), transferred under lawful mechanisms such as Google's standard contractual clauses. Your camera feed is not transferred internationally, because it never leaves your devices and your local network.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>We update this policy when we add or remove an SDK, change what we collect, change ad providers, or when applicable law changes, and we publish a new version number and effective date. Where the purpose, means, or categories of processing change, we tell you prominently in the App before the change takes effect and ask for your consent again. If you disagree, you may stop using the App and uninstall it.</p>
+
+    <h2>11. Contact</h2>
+    <div class="box">
+      <p>Developer: oudengding</p>
+      <p>Email: oudengding@gmail.com</p>
+      <p>We respond to privacy requests within 15 working days.</p>
+    </div>
+
+  <footer id="foot">This policy applies to the Google Play build.</footer>
+</div>
+</body>
+</html>
